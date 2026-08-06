@@ -19,6 +19,9 @@
 
 ## 하드웨어
 
+<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/71043e02-c59d-4198-8c6b-79353a8c2e46" />
+
+
 | 항목 | 사용한 것 | 비고 |
 |---|---|---|
 | 호스트 | Raspberry Pi 5 | 액티브 쿨러 장착 |
