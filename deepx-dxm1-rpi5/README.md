@@ -19,6 +19,9 @@ Numbers in `results/` are from a single unit. Treat them as a starting point, no
 
 ## Hardware
 
+<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/71043e02-c59d-4198-8c6b-79353a8c2e46" />
+
+
 | Part | What I used | Note |
 |---|---|---|
 | Host | Raspberry Pi 5 | Active Cooler attached |
