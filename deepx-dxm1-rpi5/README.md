@@ -23,7 +23,7 @@ Numbers in `results/` are from a single unit. Treat them as a starting point, no
 |---|---|---|
 | Host | Raspberry Pi 5 | Active Cooler attached |
 | Accelerator | DEEPX DX-M1 M.2 Module, 2280 M-key | 25 TOPS INT8, 4 GB LPDDR5 |
-| Carrier | Pimoroni NVMe Base (PIM699) | Any M-key HAT that takes **2280** and does Gen3 |
+| Carrier | MAKEROBO S457, PCIe to M.2 adapter (Type B) | Any M-key adapter that physically takes **2280** |
 | PSU | Official 27 W USB-C | 15 W is not enough |
 
 The official Raspberry Pi M.2 HAT+ only supports 2230/2242. The DX-M1 is 2280, so it does not fit. See [docs/01-hardware.md](docs/01-hardware.md) for the boards I looked at and why I picked this one.
