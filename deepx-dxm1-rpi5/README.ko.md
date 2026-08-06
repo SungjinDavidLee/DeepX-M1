@@ -23,7 +23,7 @@
 |---|---|---|
 | 호스트 | Raspberry Pi 5 | 액티브 쿨러 장착 |
 | 가속기 | DEEPX DX-M1 M.2 Module, 2280 M-key | 25 TOPS INT8, 4GB LPDDR5 |
-| 캐리어 | Pimoroni NVMe Base (PIM699) | **2280**과 Gen3를 지원하는 M-key HAT이면 됨 |
+| 캐리어 | MAKEROBO S457 (PCIe → M.2 어댑터, B형) | **2280**이 물리적으로 들어가는 M-key 어댑터면 됨 |
 | 전원 | 정품 27W USB-C | 15W로는 부족 |
 
 라즈베리파이 공식 M.2 HAT+는 2230/2242만 지원한다. DX-M1은 2280이라 들어가지 않는다. 검토한 보드와 선정 이유는 [docs/01-hardware.md](docs/01-hardware.md)에 있다.
