@@ -16,6 +16,9 @@ DX-M1은 라즈베리파이 5에서 **YOLO11-x — 계열 중 가장 큰 모델 
 
 ## 하드웨어
 
+<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/f3ad89c2-b530-4d1b-8bc5-fe7a1b65d9ad" />
+
+
 | 항목 | 사용한 것 | 비고 |
 |---|---|---|
 | 호스트 | Raspberry Pi 5 | 정품 액티브 쿨러 |
