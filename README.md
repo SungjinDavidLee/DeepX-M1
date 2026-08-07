@@ -15,6 +15,8 @@ Below that size the accelerator isn't the limit. The Pi's own CPU is: JPEG decod
 Live webcam detection ran at **29.8 FPS**, limited by the 30 fps camera rather than by inference.
 
 ## Hardware
+<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/ba2f12dd-1bfa-47ad-b825-6f9b348b2223" />
+
 
 | Part | Used here | Note |
 |---|---|---|
