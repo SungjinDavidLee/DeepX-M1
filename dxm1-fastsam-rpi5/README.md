@@ -7,7 +7,7 @@ Raspberry Pi 5에 장착한 **DEEPX DX-M1 M.2 NPU** 위에서 **FastSAM-s**를 �
 
 ---
 
-## ⚠️ 먼저 읽을 것 — 이것은 Meta의 SAM이 아니다
+## 먼저 읽을 것 — 이것은 Meta의 SAM이 아니다
 
 이 저장소에서 실행한 모델은 **FastSAM-s**이며, Meta AI의 원조 **Segment Anything Model(SAM)이 아니다.**
 
