@@ -1,0 +1,21 @@
+2026-08-13 / GR00T N1.7 × Isaac Sim 4.5 첫 연동 성공
+
+[환경]
+RTX 3090 x2, Ubuntu 22.04, 드라이버 535.309.01, 커널 5.15.0-139
+서버: ~/Isaac-GR00T (uv, py3.12), GR00T-N1.7-3B, GPU0
+클라이언트: ~/venv-isaacsim (py3.10), Isaac Sim 4.5.0 pip
+연결: ZMQ REQ tcp://localhost:5555, msgpack + msgpack-numpy
+
+[embodiment]
+OXE_DROID_RELATIVE_EEF_RELATIVE_JOINT
+
+[관측 스키마 — 서버 에러 메시지로 역추적]
+observation = {
+  "video":    {exterior_image_1_left, wrist_image_left}  (B,T,H,W,C) uint8, T=2
+  "state":    {eef_9d(9), gripper_position(1), joint_position(7)}  (B,T,D) float32
+  "language": {"annotation.language.language_instruction": [[str]]}  (B,T)
+}
+action 응답 = {eef_9d, gripper_position, joint_position} 각 (1,40,D)
+
+[결과]
+5회 반복, 관절 변화량 0.101 ~ 0.294 (합산 절대값)
